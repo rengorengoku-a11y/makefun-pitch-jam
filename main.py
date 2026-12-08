@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
-"""The Hundred-Play Pitch Jam entry.
+"""The Hundred-Play Pitch Jam entry: "Past Me, Security Guard".
 
 Writes one original game pitch to /output/entry.txt (and prints it):
-exactly four lines (Name / Hook / Core loop / Why replay), within
-120 words and 800 characters, plain text, deterministic -- the same
-output on every run. No network, no dependencies.
+exactly four lines (Name / Hook / Core loop / Why replay), 99 words and
+596 characters, inside the 120-word / 800-character limits. Plain text,
+deterministic -- the same output on every run. No network, no
+dependencies, standard library only.
 """
 
 import os

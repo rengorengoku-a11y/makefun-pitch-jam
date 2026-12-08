@@ -6,6 +6,10 @@
 
 Entry for make.fun's "The Hundred-Play Pitch Jam": a deterministic Python program that writes one original four-line game pitch — *Past Me, Security Guard*, a one-screen burglary game patrolled by ghosts of your own previous attempts — to `/output/entry.txt`.
 
+## Why this pitch
+
+The replay engine is the player's own success. Every clean run is recorded and replayed as a guard on the next run, so the safest route is always the first one to become dangerous — the game gets harder exactly where the player got comfortable, with no hand-authored levels. The jewel's rising value and the escape streak give a reason to push one more run, nightly furniture shuffles and fading oldest ghosts keep any route from staying solved, and friends' house codes turn other players' habits into fresh patrols. One screen, one jewel, one rule — touch a ghost and the alarm trips — so the first playable version is small: sneak/dash movement plus route recording and replay.
+
 ## Run it
 
 ```sh
